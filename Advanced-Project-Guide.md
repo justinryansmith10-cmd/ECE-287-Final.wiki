@@ -57,13 +57,13 @@ The system is divided into three major components:
 
 ## In-depth Module Descriptions
 
-** Input Handler **
+**Input Handler**
 * Takes Player Input from the KEY pushbuttons on the FPGA Board
 * Sends this information to the Game State Module
 * Waits 1/4 a second before allowing another input
 * Waits for an input before starting the delay system again
 
-** Game State **
+**Game State**
 * Takes in all information for frog tile position and all obstacle tile positions and assigns them a grouping of pixels in memory
 * Constantly checks to see if the frog tile is in the same spot as an obstacle tile (Collision detection)
   * if they are the same the player loses the game
@@ -73,7 +73,7 @@ The system is divided into three major components:
   * If not then the player is reset at the bottom of the screen on the next level
 * Also Updates the colors of each grouping of pixels depending on the tile type they are assigned
 
-** VGA Rendering Module **
+**VGA Rendering Module**
 * Draws all the pixels on screen their given color and position
 
 ***

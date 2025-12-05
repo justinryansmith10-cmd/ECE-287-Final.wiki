@@ -5,9 +5,10 @@ The goal of this project was to design and implement a fully functioning version
 Our implementation required designing:
 
 * A controllable frog character
-* Obstacle/cars that move in any direction across the screen
+* Obstacles that move in any direction across the screen
+* Static Obstacles
 * Win/lose states
-* Multiple levels with semi increasing difficulty
+* Multiple levels with semi-increasing difficulty
 * VGA drawing
 
 This system correctly runs on hardware containing a 50 MHz clock with no other software needed.

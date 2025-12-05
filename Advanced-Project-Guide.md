@@ -24,3 +24,25 @@ Frogger is a game where the player controls a frog across and through multiple l
 * Around trees 
 
 The goal of each level is to get to the end without coming into contact with any of the obstacles on each level. Once the player has reached the top of the screen without colliding with an obstacle the player then progresses to the next level. Once the frog has gotten through all of the levels the player has won the game! 
+
+## How to Use The VGA Module provided
+
+We were provided with a VGA driver and a memory based module that greatly helped us with designing our game. Our provided module did the following:
+
+* Divided the screen into 4x4 or 16 different squares or tiles
+* The tiles corresponded to groupings of pixels on screen
+* These pixels were passed to the VGA Driver which then colored them via a given RGB color
+
+## Our Design
+
+The basic idea of our game or any game is to "Set Locations --> Draw --> Take Input --> Update Locations --> back to Draw" repeat until some win condition is hit. 
+
++----------------------------------------------------------+
+|                        Top Module                        |
+|                                                          |
+|  +----------------+   +----------------+   +------------+|
+|  | Input Handler  | → |   Game Logic   | → | VGA Driver ||
+|  +----------------+   +----------------+   +------------+|
+|          ↑                  ↑    ↓                     ||
+|      Buttons/SW        Registers, FSMs        Pixel Output|
++----------------------------------------------------------+

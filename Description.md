@@ -1,4 +1,4 @@
-## # Objective 
+## Objective 
 
 The goal of this project was to create a basic rendition of the classic Atari game, Frogger. This game is also similar to more modern games like crossy road. Designing grid based movement and collision detection that display through a VGA port.
 

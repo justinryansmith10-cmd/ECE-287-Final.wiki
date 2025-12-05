@@ -10,8 +10,8 @@ The goal of this project was to create a basic rendition of the classic Atari ga
  * Win Mechanic/next level
 
 * Not Included
- * randomized obstacle generation 
- * procedural generation (borderline impossible and incredible inefficient in verilog)
+ ** randomized obstacle generation 
+ ** procedural generation (borderline impossible and incredible inefficient in verilog)
 
 ### Development Plans
 

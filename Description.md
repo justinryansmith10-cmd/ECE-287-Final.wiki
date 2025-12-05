@@ -4,14 +4,14 @@ The goal of this project was to create a basic rendition of the classic Atari ga
 
 ### Features
 * Included in the Current Design
-> 8x8 Grid 
-> Multiple Obstacles that may or may not exist based on the players current level
-> Collision detection 
-> Win Mechanic/next level
+ * 8x8 Grid 
+ *  Multiple Obstacles that may or may not exist based on the players current level
+ * Collision detection 
+ * Win Mechanic/next level
 
 * Not Included
-> randomized obstacle generation 
-> procedural generation (borderline impossible and incredible inefficient in verilog)
+ * randomized obstacle generation 
+ * procedural generation (borderline impossible and incredible inefficient in verilog)
 
 ### Development Plans
 
@@ -26,8 +26,8 @@ Luckily for us we are given a VGA module along with different implementations of
 * Take in inputs from the DE1_SoC via the KEY[3:0] and move the Frog tile accordingly
 * Develop Enemy tiles on screen that move, these are cars in the game
 * Develop a Win mechanic
-> once you hit the top of the screen you win the game
-> also requires us to have the ability to update and lock to a different screen
+ * once you hit the top of the screen you win the game
+ * also requires us to have the ability to update and lock to a different screen
 * Add collision detection where when the car and frog tiles come into contact you lose the game
 * Develop a system that jumps you into the next level
  

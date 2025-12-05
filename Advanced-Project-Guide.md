@@ -37,12 +37,21 @@ We were provided with a VGA driver and a memory based module that greatly helped
 
 The basic idea of our game or any game is to "Set Locations --> Draw --> Take Input --> Update Locations --> back to Draw" repeat until some win condition is hit. 
 
-+----------------------------------------------------------+
-|                        Top Module                        |
-|                                                          |
-|  +----------------+   +----------------+   +------------+|
-|  | Input Handler  | → |   Game Logic   | → | VGA Driver ||
-|  +----------------+   +----------------+   +------------+|
-|          ↑                  ↑    ↓                     ||
-|      Buttons/SW        Registers, FSMs        Pixel Output|
-+----------------------------------------------------------+
+The system is divided into three major components:
+
+- **Input Handler**
+  - Processes pushbuttons and switches
+
+- **Game Logic**
+  - Tracks frog position
+  - Moves obstacles and manages wrapping
+  - Performs collision detection
+  - Handles win/lose state transitions
+  - Controls level progression
+
+- **VGA Driver**
+  - Generates HSYNC/VSYNC timing
+  - Outputs `x, y` pixel coordinates
+  - Renders frog, obstacles, and background in real time
+
+

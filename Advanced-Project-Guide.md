@@ -1,6 +1,6 @@
 # Problem Description
 
-The goal of this project was to design and implement a fully functioning version of the classic Atari game **Frogger** using verilog and implement the hardware design onto a DE1_SoC FPGA board. Using a VGA display output and using the KEY pushbuttons as player input. The core object was to take in the typical game development language and implement it into a hardware description language. 
+The goal of this project was to design and implement a fully functioning version of the classic Atari game **Frogger** using verilog and then implement the hardware design onto a DE1_SoC FPGA board. Using a VGA display output and using the KEY pushbuttons as player input. The core objective was to take in the typical game development language and implement it into a hardware description language. 
 
 Our implementation required designing:
 
@@ -11,7 +11,7 @@ Our implementation required designing:
 * Multiple levels with semi-increasing difficulty
 * VGA drawing
 
-This system correctly runs on hardware containing a 50 MHz clock with no other software needed.
+This design correctly runs on hardware containing a 50 MHz clock with no other software needed.
 ***
 
 # Background Info
@@ -78,3 +78,13 @@ The system is divided into three major components:
 * Draws all the pixels on screen their given color and position
 
 ***
+## Conclusion
+
+Our project displays our ability to break down a complex problem into simpler parts to begin building a full solution. We were able to go from not really understanding how any of the provided material worked to be able to draw a square on screen in a specific spot to building 3 levels with collision mechanics. This project displays our ability to dive deep into learning something we were not explicitly taught and allowed us to flex our critical thinking and problem solving skills.
+
+
+
+***
+## Citations
+
+The initial VGA module was given to us by Professor Jamieson. everything but input.v, and vga_driver_memory_2.v are unchanged and directly from Professor Jamieson. vga_driver_memory_2.v concept is from Professor Jamieson but is heavily edited and changed. 

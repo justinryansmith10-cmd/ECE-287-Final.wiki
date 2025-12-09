@@ -16,7 +16,7 @@ This is a brief guide on how to play our fully function game. Using Intel's Quar
 ***
 ### Player (you) Goal
 The Goal of the player is to use the KEY inputs to navigate the green square on screen up to the top. You must avoid all objects on screen they will change color as you progress through the levels. You can refer to the following video as a quick demonstration on what it looks like to play our Game. 
-[text](https://youtu.be/o7XP3lyYTDk)
+[Quick Demo of level 0, and some mechanics](https://youtu.be/o7XP3lyYTDk)
 
 ***
 
